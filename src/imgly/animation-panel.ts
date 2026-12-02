@@ -22,7 +22,7 @@ export async function openAnimationPanel(instance: CreativeEditorSDK) {
         if (engine.block.isVisibleAtCurrentPlaybackTime(child)) {
           engine.block.select(child);
           await new Promise((resolve) => setTimeout(resolve, 100));
-          instance.ui.openPanel('//ly.img.panel/inspector/animation');
+          instance.panels.open('ly.img.panel.animation');
           break;
         }
       }
