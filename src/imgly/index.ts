@@ -24,6 +24,7 @@ import {
   PagePresetsAssetSource,
   StickerAssetSource,
   TextComponentAssetSource,
+  TransitionsAssetSource,
   TypefaceAssetSource,
   TextAssetSource,
   VectorShapeAssetSource,
@@ -209,6 +210,9 @@ export async function initVideoAnimationsEditor(cesdk: CreativeEditorSDK) {
   await Promise.all([
     cesdk.addPlugin(new BlurAssetSource()),
     cesdk.addPlugin(new CaptionPresetsAssetSource()),
+
+    // Transition presets for the cuts between clips
+    cesdk.addPlugin(new TransitionsAssetSource()),
     cesdk.addPlugin(new ImageColorsAssetSource()),
     cesdk.addPlugin(new ColorPaletteAssetSource()),
     cesdk.addPlugin(new CropPresetsAssetSource()),
